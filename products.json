@@ -1,0 +1,115 @@
+[
+  {
+    "id": 1,
+    "name": "Chocolate Strawberry Cake",
+    "price": 28.99,
+    "category": "Cakes",
+    "image": "assets/cake1.jpg",
+    "description": "Rich chocolate layers with fresh strawberry topping. A timeless classic that melts in your mouth with every bite.",
+    "reviews": [
+      { "name": "Emma", "rating": 5, "text": "Absolutely divine! Best cake I've ever had." },
+      { "name": "Liam",  "rating": 4, "text": "Delicious, rich chocolate flavor!" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Red Velvet Dream",
+    "price": 32.99,
+    "category": "Cakes",
+    "image": "assets/cake2.jpg",
+    "description": "Velvety smooth red velvet cake with cream cheese frosting. A sweet dream come true!",
+    "reviews": [
+      { "name": "Sophia", "rating": 5, "text": "The cream cheese frosting is heavenly!" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Tiramisu Cup",
+    "price": 12.99,
+    "category": "Cakes",
+    "image": "assets/cake3.jpg",
+    "description": "Classic Italian tiramisu layered with espresso-soaked ladyfingers and mascarpone cream.",
+    "reviews": [
+      { "name": "Oliver", "rating": 5, "text": "Tastes like it's straight from Italy!" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Pink Frosting Cupcake",
+    "price": 5.99,
+    "category": "Cupcakes",
+    "image": "assets/cupcake1.jpg",
+    "description": "Adorable vanilla cupcake with fluffy pink buttercream frosting and rainbow sprinkles.",
+    "reviews": [
+      { "name": "Ava",  "rating": 5, "text": "So cute and so yummy!" },
+      { "name": "Noah", "rating": 4, "text": "My kids loved these!" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Blueberry Bliss Cupcake",
+    "price": 6.49,
+    "category": "Cupcakes",
+    "image": "assets/cupcake2.jpg",
+    "description": "Fresh blueberry cupcake with creamy blue frosting topped with real blueberries.",
+    "reviews": [
+      { "name": "Mia", "rating": 5, "text": "The blueberry flavor is so fresh!" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Pink Sprinkle Donut",
+    "price": 4.49,
+    "category": "Donuts",
+    "image": "assets/donut1.jpg",
+    "description": "Classic ring donut with pink glaze and colorful sprinkles. Pure happiness in every bite!",
+    "reviews": [
+      { "name": "Lucas", "rating": 5, "text": "The glaze is perfect!" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Choco Dip Donut",
+    "price": 4.99,
+    "category": "Donuts",
+    "image": "assets/donut2.jpg",
+    "description": "Soft pink donut dipped in rich chocolate. A perfect combo of flavors!",
+    "reviews": [
+      { "name": "Isabella", "rating": 4, "text": "Love the chocolate and pink combo!" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Strawberry Soft Serve",
+    "price": 7.99,
+    "category": "Ice Cream",
+    "image": "assets/icecream1.jpg",
+    "description": "Creamy strawberry soft serve in a crispy waffle cone topped with a fresh strawberry.",
+    "reviews": [
+      { "name": "Ethan", "rating": 5, "text": "So refreshing and creamy!" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Mint Choco Chip Cone",
+    "price": 8.49,
+    "category": "Ice Cream",
+    "image": "assets/icecream2.jpg",
+    "description": "Cool mint ice cream with rich chocolate chips in a golden waffle cone.",
+    "reviews": [
+      { "name": "Charlotte", "rating": 5, "text": "The mint is so refreshing!" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Pastel Macaron Tower",
+    "price": 18.99,
+    "category": "Macarons",
+    "image": "assets/macaron1.jpg",
+    "description": "A delightful tower of pastel French macarons in pink, yellow, and blue. Perfect for gifting!",
+    "reviews": [
+      { "name": "Amelia", "rating": 5, "text": "Beautiful and tasty! Great gift idea." },
+      { "name": "James",  "rating": 5, "text": "Each flavor is unique and wonderful." }
+    ]
+  }
+]

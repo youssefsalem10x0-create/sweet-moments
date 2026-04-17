@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Sweet Moments</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/></svg>
+        Sweet Moments
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link active">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-cart-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Cart <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="cart.html" style="position:relative;display:flex;color:var(--foreground)" class="md-hide-cart">
+          <span style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" style="display:flex;color:var(--foreground)">
+          <span id="mobile-menu-icon" style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="menu.html" class="mobile-nav-link">Menu</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <main style="min-height:100vh">
+    <div class="page-header">
+      <div class="container" style="padding-bottom:2.5rem">
+        <h1 class="section-title">🍰 Our Menu</h1>
+        <p class="page-subtitle">Browse our delightful selection of handcrafted desserts</p>
+        <div class="filter-btns" id="filter-btns"></div>
+        <div class="product-grid product-grid-4" id="products-grid"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/></svg>
+            Sweet Moments
+          </div>
+          <p class="footer-desc">Handcrafted desserts made with love.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-desc">📍 123 Sweet Lane, Dessert City</p>
+          <p class="footer-desc">📞 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">Made with ❤️ by Sweet Moments © 2026</div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="cart.js"></script>
+  <script>
+    // ============================================================
+    //  البيانات الثابتة — تظهر فوراً بدون backend
+    //  لو الـ backend شغّال هيتبدّل بالبيانات منه
+    // ============================================================
+    const STATIC_PRODUCTS = [
+      { id:1,  name:"Chocolate Strawberry Cake",  price:28.99, category:"Cakes",     image:"assets/cake1.jpg" },
+      { id:2,  name:"Red Velvet Dream",            price:32.99, category:"Cakes",     image:"assets/cake2.jpg" },
+      { id:3,  name:"Tiramisu Cup",                price:12.99, category:"Cakes",     image:"assets/cake3.jpg" },
+      { id:4,  name:"Pink Frosting Cupcake",       price:5.99,  category:"Cupcakes",  image:"assets/cupcake1.jpg" },
+      { id:5,  name:"Blueberry Bliss Cupcake",     price:6.49,  category:"Cupcakes",  image:"assets/cupcake2.jpg" },
+      { id:6,  name:"Pink Sprinkle Donut",         price:4.49,  category:"Donuts",    image:"assets/donut1.jpg" },
+      { id:7,  name:"Choco Dip Donut",             price:4.99,  category:"Donuts",    image:"assets/donut2.jpg" },
+      { id:8,  name:"Strawberry Soft Serve",       price:7.99,  category:"Ice Cream", image:"assets/icecream1.jpg" },
+      { id:9,  name:"Mint Choco Chip Cone",        price:8.49,  category:"Ice Cream", image:"assets/icecream2.jpg" },
+      { id:10, name:"Pastel Macaron Tower",        price:18.99, category:"Macarons",  image:"assets/macaron1.jpg" },
+    ];
+
+    const CATEGORIES = ["All", "Cakes", "Cupcakes", "Donuts", "Ice Cream", "Macarons"];
+    const CART_ICON  = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1rem;height:1rem"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>`;
+
+    let allProducts  = STATIC_PRODUCTS;  // ابدأ بالبيانات الثابتة فوراً
+    let activeFilter = "All";
+
+    // ── window.X عشان onclick في HTML المتولّد يشوفها ──
+
+    window.setFilter = function(cat) {
+      activeFilter = cat;
+      document.querySelectorAll(".filter-btn").forEach(b => {
+        b.classList.toggle("active", b.dataset.cat === cat);
+      });
+      renderProducts();
+    };
+
+    window.addItem = function(id) {
+      const p = allProducts.find(x => x.id === id);
+      if (!p) return;
+      addToCart({ id: p.id, name: p.name, price: p.price, image: p.image });
+      showToast(p.name + " added to cart! 🧁");
+    };
+
+    function renderFilterButtons() {
+      document.getElementById("filter-btns").innerHTML = CATEGORIES.map(cat =>
+        `<button class="filter-btn${cat === activeFilter ? " active" : ""}" data-cat="${cat}" onclick="setFilter('${cat}')">${cat}</button>`
+      ).join("");
+    }
+
+    function renderProducts() {
+      const list = activeFilter === "All"
+        ? allProducts
+        : allProducts.filter(p => p.category === activeFilter);
+
+      document.getElementById("products-grid").innerHTML = list.length === 0
+        ? `<p style="grid-column:1/-1;text-align:center;color:var(--muted-foreground)">No desserts found.</p>`
+        : list.map(p => `
+            <div class="product-card" onclick="location.href='product.html?id=${p.id}'" style="cursor:pointer">
+              <div class="product-card-img">
+                <img src="${p.image}" alt="${p.name}" loading="lazy">
+              </div>
+              <div class="product-card-body">
+                <h3>${p.name}</h3>
+                <p class="product-card-category">${p.category}</p>
+                <div class="product-card-footer">
+                  <span class="product-price">$${p.price.toFixed(2)}</span>
+                  <button class="product-add-btn" onclick="event.stopPropagation(); addItem(${p.id})">
+                    ${CART_ICON} Add
+                  </button>
+                </div>
+              </div>
+            </div>`
+          ).join("");
+    }
+
+    // حاول تجيب بيانات جديدة من الـ backend (اختياري)
+    async function tryLoadFromAPI() {
+      try {
+        const res  = await fetch("http://localhost:3000/api/products");
+        const json = await res.json();
+        if (json.success && json.data.length > 0) {
+          allProducts = json.data;
+          renderProducts(); // حدّث العرض بالبيانات الجديدة
+        }
+      } catch {
+        // مشكلة؟ خلّي البيانات الثابتة شغّالة — لا تعمل حاجة
+      }
+    }
+
+    // ── الـ Init ──
+    renderFilterButtons();   // ارسم الأزرار
+    renderProducts();        // ارسم المنتجات (من البيانات الثابتة فوراً)
+    tryLoadFromAPI();        // حاول تحدّث من الـ backend في الخلفية
+  </script>
+
+</body>
+</html>

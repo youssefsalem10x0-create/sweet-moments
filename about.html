@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Sweet Moments</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h0.01"/><path d="M12 2l.9 2.1"/><path d="M17 4h0.01"/></svg>
+        Sweet Moments
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-cart-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Cart
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="cart.html" style="position:relative;display:flex;color:var(--foreground)" class="md-hide-cart">
+          <span style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" style="display:flex;color:var(--foreground)">
+          <span id="mobile-menu-icon" style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="menu.html" class="mobile-nav-link">Menu</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT (static — no JS needed) ===== -->
+  <main style="min-height:100vh">
+    <div class="about-page">
+      <div class="container">
+        <h1 class="section-title">🍰 Our Story</h1>
+        <p class="page-subtitle">A little bakery with a big heart</p>
+
+        <div class="about-grid">
+          <div class="about-grid-img">
+            <img src="assets/about-bakery.jpg" alt="Our bakery" loading="lazy">
+          </div>
+          <div class="about-grid-text">
+            <h2>From Our Kitchen to Your Heart</h2>
+            <p>Sweet Moments began in 2018 when our founder, Lily Chen, started baking cupcakes in her tiny apartment kitchen. What started as gifts for friends and family quickly became a beloved local sensation.</p>
+            <p>Today, our team of passionate bakers creates over 1,000 desserts daily — each one made from scratch with the same love and attention to detail that started it all.</p>
+            <p>Our mission is simple: to create sweet moments that bring people together and make every day a little sweeter. 💕</p>
+          </div>
+        </div>
+
+        <h2 class="section-title" style="margin-bottom:2.5rem">Our Values</h2>
+        <div class="values-grid">
+
+          <div class="value-card">
+            <div class="value-icon">
+              <span style="display:flex;width:2rem;height:2rem">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </span>
+            </div>
+            <h3>Made with Love</h3>
+            <p>Every dessert is handcrafted with care and passion by our talented bakers.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <span style="display:flex;width:2rem;height:2rem">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              </span>
+            </div>
+            <h3>Premium Quality</h3>
+            <p>We use only the finest, freshest ingredients sourced from trusted suppliers.</p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <span style="display:flex;width:2rem;height:2rem">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+              </span>
+            </div>
+            <h3>Eco-Friendly</h3>
+            <p>Sustainable packaging and locally sourced ingredients for a better planet.</p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/></svg>
+            Sweet Moments
+          </div>
+          <p class="footer-desc">Handcrafted desserts made with love.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-desc">📍 123 Sweet Lane, Dessert City</p>
+          <p class="footer-desc">📞 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">Made with ❤️ by Sweet Moments © 2026</div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- cart.js عشان يحدّث شارة السلة في الـ navbar -->
+  <script src="cart.js"></script>
+
+</body>
+</html>

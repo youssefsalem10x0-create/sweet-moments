@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product — Sweet Moments</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h0.01"/><path d="M12 2l.9 2.1"/><path d="M17 4h0.01"/></svg>
+        Sweet Moments
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link active">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-cart-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Cart
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="cart.html" style="position:relative;display:flex;color:var(--foreground)" class="md-hide-cart">
+          <span style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" style="display:flex;color:var(--foreground)">
+          <span id="mobile-menu-icon" style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="menu.html" class="mobile-nav-link">Menu</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main style="min-height:100vh">
+    <div id="product-content">
+      <p style="text-align:center;padding-top:10rem;color:var(--muted-foreground)">Loading product…</p>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/></svg>
+            Sweet Moments
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-desc">📞 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">Made with ❤️ by Sweet Moments © 2026</div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="cart.js"></script>
+
+  <script>
+    // ============================================================
+    //  product.js — منطق صفحة تفاصيل المنتج
+    // ============================================================
+
+    const API_BASE = "http://localhost:3000/api";
+
+    let currentQty = 1;  // الكمية الحالية المختارة
+
+    // قراءة الـ id من URL (مثال: product.html?id=3)
+    const urlParams  = new URLSearchParams(window.location.search);
+    const productId  = urlParams.get("id");
+
+    // ------ تحميل المنتج ------
+    async function loadProduct() {
+      if (!productId) {
+        showNotFound();
+        return;
+      }
+
+      try {
+        const res  = await fetch(`${API_BASE}/products/${productId}`);
+        const json = await res.json();
+
+        if (!res.ok || !json.success) {
+          showNotFound();
+          return;
+        }
+
+        renderProduct(json.data);
+
+      } catch (err) {
+        document.getElementById("product-content").innerHTML =
+          `<p style="text-align:center;padding-top:8rem;color:var(--muted-foreground)">Could not load product.</p>`;
+      }
+    }
+
+    // ------ رسم صفحة المنتج ------
+    function renderProduct(p) {
+      // عمل النجوم
+      const stars = Array.from({ length: 5 }, (_, i) =>
+        `<span class="${i < 4 ? 'star-filled' : 'star-empty'}" style="display:inline-flex">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" style="width:1rem;height:1rem"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </span>`
+      ).join("");
+
+      // بناء الـ Reviews HTML
+      const reviewsHTML = p.reviews && p.reviews.length ? `
+        <div class="reviews-section">
+          <h2 class="reviews-title">💬 Reviews</h2>
+          <div class="reviews-grid">
+            ${p.reviews.map(r => {
+              const rStars = Array.from({ length: 5 }, (_, i) =>
+                `<span class="${i < r.rating ? 'star-filled' : 'star-empty'}" style="display:inline-flex">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" style="width:0.9rem;height:0.9rem"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                </span>`
+              ).join("");
+              return `
+              <div class="review-card">
+                <div class="review-stars">${rStars}</div>
+                <p class="review-text">"${r.text}"</p>
+                <p class="review-author">— ${r.name}</p>
+              </div>`;
+            }).join("")}
+          </div>
+        </div>` : "";
+
+      document.getElementById("product-content").innerHTML = `
+        <div class="product-detail">
+          <div class="container">
+            <a href="menu.html" class="back-link">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1rem;height:1rem"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+              Back to Menu
+            </a>
+            <div class="product-detail-grid">
+              <div class="product-detail-img">
+                <img src="${p.image}" alt="${p.name}">
+              </div>
+              <div class="product-detail-info">
+                <p class="product-detail-cat">${p.category}</p>
+                <h1 class="product-detail-name">${p.name}</h1>
+                <p class="product-detail-desc">${p.description}</p>
+                <p class="product-detail-price">$${p.price.toFixed(2)}</p>
+
+                <!-- عناصر التحكم في الكمية -->
+                <div class="qty-controls">
+                  <span>Quantity:</span>
+                  <div class="qty-box">
+                    <button onclick="changeQty(-1)" style="display:flex">
+                      <span style="width:1.25rem;height:1.25rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/></svg></span>
+                    </button>
+                    <span class="qty-num" id="qty-display">1</span>
+                    <button onclick="changeQty(1)" style="display:flex">
+                      <span style="width:1.25rem;height:1.25rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5v14"/></svg></span>
+                    </button>
+                  </div>
+                </div>
+
+                <button class="btn-primary" style="font-size:1.125rem;width:100%" onclick="addProductToCart(${p.id}, '${p.name}', ${p.price}, '${p.image}')">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                  Add to Cart
+                </button>
+              </div>
+            </div>
+            ${reviewsHTML}
+          </div>
+        </div>`;
+
+      // حدّث عنوان الصفحة
+      document.title = `${p.name} — Sweet Moments`;
+    }
+
+    function showNotFound() {
+      document.getElementById("product-content").innerHTML = `
+        <div class="container" style="padding-top:8rem;text-align:center">
+          <p style="font-size:1.25rem;color:var(--muted-foreground)">Product not found 😢</p>
+          <a href="menu.html" class="btn-primary" style="margin-top:1.5rem;display:inline-flex">Back to Menu</a>
+        </div>`;
+    }
+
+    // ------ التحكم في الكمية ------
+
+    /** زوّد أو قلّل الكمية (عملية حسابية: جمع أو طرح) */
+    function changeQty(delta) {
+      currentQty = currentQty + delta;           // الجمع أو الطرح
+      if (currentQty < 1) currentQty = 1;        // الحد الأدنى 1
+      document.getElementById("qty-display").textContent = currentQty;
+    }
+
+    /** أضف للسلة بالكمية المختارة */
+    function addProductToCart(id, name, price, image) {
+      addToCart({ id, name, price, image }, currentQty);
+      showToast(`${currentQty}x ${name} added to cart! 🧁`);
+    }
+
+    // ابدأ تحميل المنتج
+    document.addEventListener("DOMContentLoaded", loadProduct);
+  </script>
+
+</body>
+</html>

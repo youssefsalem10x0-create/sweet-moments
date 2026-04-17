@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sweet Moments — Handcrafted Desserts</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h0.01"/><path d="M12 2l.9 2.1"/><path d="M17 4h0.01"/></svg>
+        Sweet Moments
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+        <a href="cart.html" class="nav-cart-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Cart
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="cart.html" style="position:relative;display:flex;color:var(--foreground)" class="md-hide-cart">
+          <span style="width:1.5rem;height:1.5rem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          </span>
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" style="display:flex;color:var(--foreground)">
+          <span id="mobile-menu-icon" style="width:1.5rem;height:1.5rem">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="menu.html" class="mobile-nav-link">Menu</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main style="min-height:100vh">
+
+    <!-- Hero Section -->
+    <section class="hero gradient-hero">
+      <div class="hero-bg"><img src="assets/hero-desserts.jpg" alt="Delicious desserts"></div>
+      <div class="hero-float hero-float-1" style="width:2.5rem;height:2.5rem">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+      </div>
+      <div class="hero-float hero-float-2" style="width:2rem;height:2rem">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"/></svg>
+      </div>
+      <div class="hero-float hero-float-3" style="width:3rem;height:3rem">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10 4 4 0 0 1-5-5 4 4 0 0 1-5-5"/><path d="M8.5 8.5v.01"/><path d="M16 15.5v.01"/><path d="M12 12v.01"/></svg>
+      </div>
+      <div class="hero-content">
+        <h1 class="animate-fade-in-up">Sweet Moments,<br><span>Made with Love</span></h1>
+        <p class="animate-fade-in-up" style="animation-delay:0.2s">
+          Handcrafted desserts that bring joy to every occasion. From fluffy cupcakes to dreamy ice cream — every bite is magic! ✨
+        </p>
+        <div class="hero-buttons animate-fade-in-up" style="animation-delay:0.4s">
+          <a href="menu.html" class="btn-primary" style="font-size:1.125rem">
+            Order Now
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="about.html" class="btn-accent" style="font-size:1.125rem">Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="products-section">
+      <div class="container">
+        <h2 class="section-title">✨ Our Favorites</h2>
+        <p class="products-subtitle">Handpicked treats that our customers can't stop talking about</p>
+
+        <!-- المنتجات تتحمّل هنا من الـ API -->
+        <div class="product-grid product-grid-4" id="featured-products">
+          <p style="text-align:center;color:var(--muted-foreground);grid-column:1/-1">Loading products…</p>
+        </div>
+
+        <div style="text-align:center;margin-top:2.5rem">
+          <a href="menu.html" class="btn-primary">
+            View Full Menu
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+      <div class="container">
+        <div class="about-preview-grid">
+          <div class="about-preview-text">
+            <h2 class="section-title" style="text-align:left;margin-bottom:1.5rem">Our Sweet Story 🍰</h2>
+            <p>Born from a passion for creating happiness, Sweet Moments started in a tiny kitchen with a big dream. Today, we handcraft every dessert with the finest ingredients and a whole lot of love.</p>
+            <a href="about.html" class="btn-accent" style="margin-top:1.5rem;display:inline-flex">
+              Learn More
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+          <div class="about-preview-img">
+            <img src="assets/about-bakery.jpg" alt="Our bakery" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials-section">
+      <div class="container">
+        <h2 class="section-title" style="margin-bottom:3rem">💬 What Our Customers Say</h2>
+        <div id="testimonials-widget"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h0.01"/><path d="M12 2l.9 2.1"/><path d="M17 4h0.01"/></svg>
+            Sweet Moments
+          </div>
+          <p class="footer-desc">Handcrafted desserts made with love. Every bite is a sweet moment to remember.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-desc">📍 123 Sweet Lane, Dessert City</p>
+          <p class="footer-desc">📞 (555) 123-4567</p>
+          <p class="footer-desc">✉️ hello@sweetmoments.com</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg></a>
+            <a href="#" class="footer-social"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="#" class="footer-social"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        Made with <svg class="heart-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg> by Sweet Moments © 2026
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- cart.js أولاً لأن index.js محتاجه -->
+  <script src="cart.js"></script>
+
+  <script>
+    // ============================================================
+    //  index.js — منطق الصفحة الرئيسية فقط
+    // ============================================================
+
+    const API_BASE = "http://localhost:3000/api";
+
+    // ------ تحميل المنتجات المميزة ------
+    async function loadFeaturedProducts() {
+      try {
+        const res      = await fetch(`${API_BASE}/products`);
+        const json     = await res.json();
+        const products = json.data || [];
+
+        const container = document.getElementById("featured-products");
+
+        // اعرض أول 4 منتجات فقط
+        const featured = products.slice(0, 4);
+
+        container.innerHTML = featured.map(p => `
+          <div class="product-card" onclick="location.href='product.html?id=${p.id}'">
+            <div class="product-card-img">
+              <img src="${p.image}" alt="${p.name}" loading="lazy">
+            </div>
+            <div class="product-card-body">
+              <h3>${p.name}</h3>
+              <p class="product-card-category">${p.category}</p>
+              <div class="product-card-footer">
+                <span class="product-price">$${p.price.toFixed(2)}</span>
+                <button class="product-add-btn" onclick="event.stopPropagation(); handleAddToCart(${p.id}, '${p.name}', ${p.price}, '${p.image}')">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1rem;height:1rem"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+                  Add
+                </button>
+              </div>
+            </div>
+          </div>
+        `).join("");
+
+      } catch (err) {
+        console.error("فشل تحميل المنتجات:", err);
+        document.getElementById("featured-products").innerHTML =
+          `<p style="color:var(--muted-foreground);grid-column:1/-1">Could not load products. Make sure the backend is running.</p>`;
+      }
+    }
+
+    // إضافة للسلة من الصفحة الرئيسية
+    function handleAddToCart(id, name, price, image) {
+      addToCart({ id, name, price, image });
+      showToast(`${name} added to cart! 🧁`);
+    }
+
+    // ------ Testimonials Carousel ------
+    const testimonials = [
+      { name: "Emma W.",   text: "The cupcakes are absolutely divine! Every birthday party needs Sweet Moments. 🎂", rating: 5 },
+      { name: "Liam K.",   text: "Best donuts in town! The pink sprinkle donut is my daily guilty pleasure. 🍩",     rating: 5 },
+      { name: "Sophia R.", text: "Their macarons are like little pieces of heaven. Perfect for gifting! 💝",         rating: 5 },
+      { name: "Noah T.",   text: "My kids go crazy for the ice cream cones. So creamy and delicious! 🍦",            rating: 4 },
+    ];
+
+    let currentIndex = 0; // المؤشر الحالي للـ testimonial المعروض
+
+    function renderTestimonials() {
+      const t = testimonials[currentIndex];
+      const stars = Array.from({ length: 5 }, (_, i) =>
+        `<span class="${i < t.rating ? 'star-filled' : 'star-empty'}" style="display:inline-flex">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1rem;height:1rem"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </span>`
+      ).join("");
+
+      const dots = testimonials.map((_, i) =>
+        `<button class="testimonial-dot${i === currentIndex ? ' active' : ''}" onclick="goToTestimonial(${i})"></button>`
+      ).join("");
+
+      document.getElementById("testimonials-widget").innerHTML = `
+        <div class="testimonial-card">
+          <div class="testimonial-stars">${stars}</div>
+          <p class="testimonial-text">"${t.text}"</p>
+          <p class="testimonial-author">— ${t.name}</p>
+        </div>
+        <div class="testimonial-controls">
+          <button class="testimonial-btn" onclick="prevTestimonial()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div class="testimonial-dots">${dots}</div>
+          <button class="testimonial-btn" onclick="nextTestimonial()">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>`;
+    }
+
+    // الانتقال للتالي (العملية الحسابية: مودولو عشان يلف)
+    function nextTestimonial() {
+      currentIndex = (currentIndex + 1) % testimonials.length;
+      renderTestimonials();
+    }
+
+    // الانتقال للسابق
+    function prevTestimonial() {
+      currentIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
+      renderTestimonials();
+    }
+
+    // الانتقال لرقم معين
+    function goToTestimonial(index) {
+      currentIndex = index;
+      renderTestimonials();
+    }
+
+    // ------ Init ------
+    document.addEventListener("DOMContentLoaded", () => {
+      loadFeaturedProducts();
+      renderTestimonials();
+      // دوّر الـ testimonials كل 5 ثوانٍ
+      setInterval(nextTestimonial, 5000);
+    });
+  </script>
+
+</body>
+</html>

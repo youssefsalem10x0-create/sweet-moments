@@ -1,0 +1,25 @@
+[
+  {
+    "id": "344006da-e8b2-4f22-b19b-db3aca2ff9ce",
+    "createdAt": "2026-04-17T21:23:06.278Z",
+    "status": "pending",
+    "customer": {
+      "fullName": "youssef salem",
+      "email": "Youssefsalemx@gmail.com",
+      "phone": "+201032203612",
+      "address": "23 Ali Fathy El-Qasabgi Street, Giza",
+      "city": "gize",
+      "zip": "12519"
+    },
+    "items": [
+      {
+        "id": 2,
+        "name": "Red Velvet Dream",
+        "price": 32.99,
+        "quantity": 1,
+        "subtotal": 32.99
+      }
+    ],
+    "total": 32.99
+  }
+]

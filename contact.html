@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Sweet Moments</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3"/><path d="M12 8v3"/><path d="M17 8v3"/><path d="M7 4h0.01"/><path d="M12 2l.9 2.1"/><path d="M17 4h0.01"/></svg>
+        Sweet Moments
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+        <a href="cart.html" class="nav-cart-btn">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg>
+          Cart
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+      </div>
+      <div style="display:flex;align-items:center;gap:1rem">
+        <a href="cart.html" style="position:relative;display:flex;color:var(--foreground)" class="md-hide-cart">
+          <span style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></svg></span>
+          <span class="cart-badge cart-badge-val" style="display:none">0</span>
+        </a>
+        <button class="mobile-menu-btn" id="mobile-menu-btn" style="display:flex;color:var(--foreground)">
+          <span id="mobile-menu-icon" style="width:1.5rem;height:1.5rem"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <div class="mobile-nav-inner">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+        <a href="menu.html" class="mobile-nav-link">Menu</a>
+        <a href="about.html" class="mobile-nav-link">About</a>
+        <a href="contact.html" class="mobile-nav-link">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main style="min-height:100vh">
+    <div class="contact-page">
+      <div class="container">
+        <h1 class="section-title">📞 Get in Touch</h1>
+        <p class="page-subtitle">We'd love to hear from you! Drop us a message or visit our bakery.</p>
+
+        <div class="contact-grid">
+
+          <!-- فورم التواصل -->
+          <div class="contact-form">
+
+            <div class="contact-form-field">
+              <label>Name</label>
+              <input class="form-input" type="text" id="contact-name" placeholder="Your name">
+              <p class="form-error" id="error-name" style="display:none"></p>
+            </div>
+
+            <div class="contact-form-field">
+              <label>Email</label>
+              <input class="form-input" type="email" id="contact-email" placeholder="your@email.com">
+              <p class="form-error" id="error-email" style="display:none"></p>
+            </div>
+
+            <div class="contact-form-field">
+              <label>Message</label>
+              <textarea class="form-input" id="contact-message" rows="5" placeholder="Tell us what's on your mind…" style="resize:none"></textarea>
+              <p class="form-error" id="error-message" style="display:none"></p>
+            </div>
+
+            <button class="contact-submit-btn" id="submit-btn" onclick="submitContact()">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>
+              Send Message
+            </button>
+
+          </div>
+
+          <!-- معلومات التواصل -->
+          <div>
+            <div class="contact-info-card">
+              <div class="contact-info-row">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem;color:var(--secondary);flex-shrink:0"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>123 Sweet Lane, Dessert City, DC 12345</span>
+              </div>
+              <div class="contact-info-row">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem;color:var(--secondary);flex-shrink:0"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>(555) 123-4567</span>
+              </div>
+              <div class="contact-info-row">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem;color:var(--secondary);flex-shrink:0"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>hello@sweetmoments.com</span>
+              </div>
+            </div>
+            <div class="map-container">
+              <iframe title="Our Location"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.2!2d-73.98!3d40.75!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQ1JzAwLjAiTiA3M8KwNTgnNDguMCJX!5e0!3m2!1sen!2sus!4v1"
+                allowfullscreen loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/></svg>
+            Sweet Moments
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html" class="footer-link">Home</a>
+            <a href="menu.html" class="footer-link">Menu</a>
+            <a href="about.html" class="footer-link">About</a>
+            <a href="contact.html" class="footer-link">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <p class="footer-desc">📞 (555) 123-4567</p>
+        </div>
+      </div>
+      <div class="footer-bottom">Made with ❤️ by Sweet Moments © 2026</div>
+    </div>
+  </footer>
+
+  <div id="toast-container" class="toast-container"></div>
+
+  <script src="cart.js"></script>
+
+  <script>
+    // ============================================================
+    //  contact.js — منطق صفحة التواصل
+    // ============================================================
+
+    const API_BASE = "http://localhost:3000/api";
+
+    /** عرض أو إخفاء رسالة خطأ لحقل معين */
+    function showError(fieldId, message) {
+      const el = document.getElementById(`error-${fieldId}`);
+      if (el) { el.textContent = message; el.style.display = "block"; }
+    }
+    function clearError(fieldId) {
+      const el = document.getElementById(`error-${fieldId}`);
+      if (el) { el.textContent = ""; el.style.display = "none"; }
+    }
+
+    /** التحقق من صحة الفورم قبل الإرسال */
+    function validateForm(name, email, message) {
+      let isValid = true;
+
+      // امسح الأخطاء القديمة
+      ["name", "email", "message"].forEach(clearError);
+
+      if (!name.trim()) {
+        showError("name", "Name is required");
+        isValid = false;
+      }
+
+      if (!email.trim()) {
+        showError("email", "Email is required");
+        isValid = false;
+      } else if (!/\S+@\S+\.\S+/.test(email)) {
+        // regex بسيط للتحقق من صيغة الإيميل
+        showError("email", "Invalid email format");
+        isValid = false;
+      }
+
+      if (!message.trim()) {
+        showError("message", "Message is required");
+        isValid = false;
+      }
+
+      return isValid; // true = الفورم صح، false = فيه أخطاء
+    }
+
+    /** إرسال رسالة التواصل للـ Backend */
+    async function submitContact() {
+      const name    = document.getElementById("contact-name").value;
+      const email   = document.getElementById("contact-email").value;
+      const message = document.getElementById("contact-message").value;
+
+      // تحقق من الفورم أولاً
+      if (!validateForm(name, email, message)) return;
+
+      // غيّر حالة الزر لـ "Sending…"
+      const btn = document.getElementById("submit-btn");
+      btn.disabled = true;
+      btn.innerHTML = `<span class="spinner"></span> Sending…`;
+
+      try {
+        const res  = await fetch(`${API_BASE}/contact`, {
+          method:  "POST",
+          headers: { "Content-Type": "application/json" },
+          body:    JSON.stringify({ name, email, message }),
+        });
+
+        const json = await res.json();
+
+        if (!res.ok || !json.success) {
+          // عرض أخطاء السيرفر لو فيه
+          if (json.errors) {
+            Object.entries(json.errors).forEach(([field, msg]) => showError(field, msg));
+          }
+          throw new Error(json.error || "Failed to send message");
+        }
+
+        // نجاح: امسح الفورم
+        showToast("Message sent! We'll get back to you soon 💌");
+        document.getElementById("contact-name").value    = "";
+        document.getElementById("contact-email").value   = "";
+        document.getElementById("contact-message").value = "";
+
+      } catch (err) {
+        showToast(err.message || "Something went wrong. Please try again.", "error");
+      } finally {
+        // رجّع الزر لحالته الأصلية
+        btn.disabled = false;
+        btn.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:1.25rem;height:1.25rem"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg> Send Message`;
+      }
+    }
+  </script>
+
+</body>
+</html>
